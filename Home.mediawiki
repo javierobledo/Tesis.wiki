@@ -1,4 +1,4 @@
-Welcome to the Tesis wiki!
+Welcome to the Thesis wiki! Here you'll be found documentation to understand the programs developed and how to use them to analyze the ECCO-TCP Dataset. 
 
 == Documentation ==
 
