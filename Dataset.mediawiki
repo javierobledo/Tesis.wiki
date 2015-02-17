@@ -1,0 +1,1 @@
+ECCO-TCP represents a Corpus of books from the XVIII century, which is found in http://www.textcreationpartnership.org/docs/texts/ecco_files.html (XML files)
