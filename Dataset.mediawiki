@@ -1,1 +1,3 @@
-ECCO-TCP represents a Corpus of books from the XVIII century, which is found in http://www.textcreationpartnership.org/docs/texts/ecco_files.html (XML files)
+ECCO-TCP represents a Corpus of 2387 english books from the XVIII century, which is found in http://www.textcreationpartnership.org/docs/texts/ecco_files.html (XML files).
+
+These files were processed with a python program using the BeautifulSoup module to obtain the raw text only. The result are two files: headers.csv and books.csv. The first one contains the metadata of each book in CSV format, with three columns: "book_id";"year_of_publication";"title". The second one contains the book_id and text of each book in a CSV file with two columns: "book_id","text".
