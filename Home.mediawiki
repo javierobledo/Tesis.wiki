@@ -5,6 +5,7 @@ Welcome to the Tesis wiki!
 * [[Dataset]]
 * [[Exploratory Analysis]]
 * [[Use & Adoption Index]]
-* [[Biclustering]]
+* [[Spectral Biclustering]]
 * [[Internal Validation of Clusters]]
 * [[LDA with Mallet]]
+* [[Topic Representation]]
