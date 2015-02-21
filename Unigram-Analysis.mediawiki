@@ -14,3 +14,6 @@ As the ECCO-TCP corpus has timestamp (the date of publication of each book), we 
 Where <math>t_i</math> is the start and <math>t_f</math> is the end of a time period (time-slice). For example, if you want to calculate the term frequency of "kindom" in the decade between 1710 and 1720, this is done by:
 
 <math>f(kingdom,1710,1720,D)=\sum_{1710\leq t <1720}\sum_{d\in D_t}f(kingdom,d)</math>
+
+==Document Frequency==
+
