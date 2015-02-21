@@ -7,4 +7,5 @@ Be <math>w</math> a term and <math>D=\{d_1,d_2,...,d_n\}</math> a corpus of <mat
 
 Where <math>f(w,d)</math> is the amount of time the term <math>w</math> is found in document <math>d</math>
 
-As the ECCO-TCP corpus has timestamp (the date of publication of each book), we can define <math>D_t</math> as a corpus of documents which year of publication was <math>t</math>. A time-slice of the original corpus is defined by <math>D_t_i</math>
+As the ECCO-TCP corpus has timestamp (the date of publication of each book), we can define <math>D_t</math> as a corpus of documents which year of publication was <math>t</math>. With this in mind, we can define the term frequency for a time-slice as:
+<math>f(w,t_i,t_f,D)=\sum_{t_i\leq t <t_f}\sum_{d\in D_t}f(w,d)</math>
