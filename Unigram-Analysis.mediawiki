@@ -1,6 +1,8 @@
 For this analysis each document in the ECCO-TCP corpus was tokenized word for word. In order to observe an evolution in the use and adoption of terms, the corpus is sliced in decades for a complete time-analysis of term frequencies.
 
-==Term Frequency==
+==Definitions==
+
+===Term Frequency===
 Be <math>w</math> a term and <math>D=\{d_1,d_2,...,d_n\}</math> a corpus of <math>n</math> documents, the term frequency <math>f(w,D)</math> of a term <math>w</math> in a corpus of documents <math>D</math> is defined by:
 
 <math>f(w,D)=\sum_{d\in D}f(w,d)</math>
@@ -15,7 +17,7 @@ Where <math>t_i</math> is the start and <math>t_f</math> is the end of a time pe
 
 <math>f(kingdom,1710,1720,D)=\sum_{1710\leq t <1720}\sum_{d\in D_t}f(kingdom,d)</math>
 
-==Document Frequency==
+===Document Frequency===
 
 This kind of frequency, denoted by <math>df(w,D)</math>, represents the amount of document <math>d\in D</math> which contains the term <math>w</math>:
 
@@ -25,7 +27,7 @@ Be <math>D_t</math> a corpus of documents which year of publication was <math>t<
 
 <math>df(w,t_i,t_f,D)=\sum_{t_i\leq t<t_f}|\{d\in D_t|w\in d\}|</math>
 
-==Relative Frequencies==
+===Relative Frequencies===
 Each kind of frequency described below can be normalized:
 
 Relative Term frequency:
@@ -36,5 +38,5 @@ Relative Document frequency:
 
 <math>dfr(w,t_i,t_f,D)=\frac{\sum_{t_i\leq t<t_f}|\{d\in D_t|w\in d\}|}{\sum_{t_i\leq t<t_f}|D_t|}</math>
 
-==Top-k terms==
-If you order the terms in the vocabulary of a corpus by the frequency (usually the term frequency) top-down, the top-k terms are the first k terms in the ranking.
+===Top-k terms===
+If you order the terms in the vocabulary of a corpus by the frequency (usually the term frequency) top-down, the top-k terms are the first k terms in the ranking (the k most frequent terms).
