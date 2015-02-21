@@ -5,8 +5,8 @@ Be <math>(w_1, w_2)</math> a dupla which represent a bigram composed by term <ma
 
 The LLR score is defined by:
 
-<math>LLR(w_1,w_2,\sim w_1,\sim w_2)\approx \sum_{ij}\frac{(k_{ji}-n_{i}q_{j})^2}{n_{i}q_{j}(1-q_{j})}</math>
+<math>LLR(w_1,w_2)\approx \sum_{ij}\frac{(k_{ji}-n_{i}q_{j})^2}{n_{i}q_{j}(1-q_{j})}</math>
 
-Where <math>i,j\in \{w_1,w_2\}</math>; <math>q_j=\frac{\sum_{i}k_{ji}}{\sum_{ij}k_{ji}}</math> and <math>n_i=\sum_jk_{ji}</math>
+Where <math>i,j\in \{w_1,w_2,\sim w_1,\sim w_2\}</math>; <math>q_j=\frac{\sum_{i}k_{ji}}{\sum_{ij}k_{ji}}</math> and <math>n_i=\sum_jk_{ji}</math>
 ===Top-k Bigrams===
 The top-k bigrams are similar to the case of unigram, but the order is made by the LLR value of each bigram. If you order the bigrams in the vocabulary of a corpus (vocabulary of bigrams) by the LLR top-down, the top-k bigrams are the first k bigrams in the ranking.
