@@ -17,6 +17,6 @@ Where <math>t_i</math> is the start and <math>t_f</math> is the end of a time pe
 
 ==Document Frequency==
 
-This kind of frequency, denoted by <math>df(w,D)</math>, represents the amount of document <math>d\in D<math> which contains the term <math>w</math>:
+This kind of frequency, denoted by <math>df(w,D)</math>, represents the amount of document <math>d\in D</math> which contains the term <math>w</math>:
 
 <math>df(w,D) = |\{d\in D|w\in d\}|</math>
