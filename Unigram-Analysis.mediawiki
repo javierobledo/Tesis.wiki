@@ -37,4 +37,4 @@ Relative Document frequency:
 <math>dfr(w,t_i,t_f,D)=\frac{\sum_{t_i\leq t<t_f}|\{d\in D_t|w\in d\}|}{\sum_{t_i\leq t<t_f}|D_t|}</math>
 
 ==Top-k terms==
-Supous 
+If you order the terms in the vocabulary of a corpus by the frequency (usually the term frequency) top-down, the top-k terms are the first k terms in the ranking.
