@@ -1,0 +1,6 @@
+This kind of analysis is made for extract information directly from the dataset. By this way we can determinate, for example, whether any cluster analysis will be worthwhile.
+
+The study was made for unigrams and bigrams:
+
+* [[Unigram Analysis]]
+* [[Bigram Analysis]]
