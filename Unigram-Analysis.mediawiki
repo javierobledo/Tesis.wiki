@@ -35,3 +35,6 @@ Relative Term frequency:
 Relative Document frequency:
 
 <math>dfr(w,t_i,t_f,D)=\frac{\sum_{t_i\leq t<t_f}|\{d\in D_t|w\in d\}|}{\sum_{t_i\leq t<t_f}|D_t|}</math>
+
+==Top-k terms==
+Supous 
