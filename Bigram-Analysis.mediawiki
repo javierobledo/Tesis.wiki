@@ -1,6 +1,5 @@
-==Log-Likelihood Ratio==
 In the case of bigrams, there is a better metric than the frecuency, the log-likelihood ratio score or LLR.
-
+==Log-Likelihood Ratio==
 Be <math>(w_1, w_2)</math> a dupla which represent a bigram composed by term <math>w_1</math> and term <math>w_2</math>.  To compute the score, it is handy to restate these counts slightly as the number of times the terms occurred together (let's call this <math>k_{w_{1},w_{2}}</math>), the number of times each has occurred without the other (let's call these <math>k_{w_{1},\sim w_{2}}</math> and <math>k_{\sim w_{1},w_{2}}</math>) and the number of times something has been observed that was neither of these terms (let's call this <math>k_{\sim w_{1},\sim w_{2}}</math>).
 
 The LLR score is defined by:
