@@ -26,3 +26,6 @@ Be <math>D_t</math> a corpus of documents which year of publication was <math>t<
 <math>df(w,t_i,t_f,D)=\sum_{t_i\leq t<t_f}|\{d\in D_t|w\in d\}|</math>
 
 ==Relative Frequencies==
+Each kind of frequency described below can be normalized:
+
+<math>fr(w,t_i,t_f,D)=\frac{\sum_{t_i\leq t <t_f}\sum_{d\in D_t}f(w,d)}{\sum_{t_i\leq t <t_f}\sum_{d\in D_t}\sum_{v\in d}f(v,d)}</math>
