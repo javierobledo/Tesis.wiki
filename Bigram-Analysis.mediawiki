@@ -5,7 +5,7 @@ Be <math>(w_1, w_2)</math> a dupla which represent a bigram composed by term <ma
 
 The LLR score is defined by:
 
-<math>LLR\approx \sum_{ij}\frac{k_{ji}}{}</math>
+<math>LLR(w_1,w_2)\approx \sum_{ij}\frac{(k_{ji}-n_{i}q_{j})^2}{}</math>
 
 Where <math>i,j\in {w_1,w_2}</math>
 ==Top-k Bigrams==
