@@ -40,3 +40,13 @@ Relative Document frequency:
 
 ===Top-k terms===
 If you order the terms in the vocabulary of a corpus by the frequency (usually the term frequency) top-down, the top-k terms are the first k terms in the ranking (the k most frequent terms).
+
+==Algorithm==
+
+# Por cada década en el período comprendido desde el 1700 al 1800 (siglo XVIII):
+
+## Obtener la frecuencia relativa de cada término que compone el vocabulario de dicho período
+## Ordenar los términos del período de acuerdo a su frecuencia relativa
+## Obtener los top-k términos del período
+
+# Graficar la evolución de los k-terminos en cada período.
