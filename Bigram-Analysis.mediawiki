@@ -7,5 +7,5 @@ The LLR score is defined by:
 
 <math>LLR(w_1,w_2)\approx \sum_{ij}\frac{(k_{ji}-n_{i}q_{j})^2}{n_{i}q_{j}(1-q_{j})}</math>
 
-Where <math>i,j\in {w_1,w_2}</math>; <math></math> and <math></math>
+Where <math>i,j\in {w_1,w_2}</math>; <math>q_j=\frac{\sum_{i}k_{ji}}{\sum_{ij}k_{ji}}</math> and <math></math>
 ==Top-k Bigrams==
