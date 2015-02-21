@@ -1,1 +1,6 @@
-<math>\sqrt{1-e^2}</math>
+For this analysis each document in the ECCO-TCP corpus was tokenized word for word. In order to observe an evolution in the use and adoption of terms, the corpus is sliced in decades for a complete time-analysis of term frequencies.
+
+==Term Frequency==
+Defined by
+
+<math>f(w,D)=\sum_{d\in D}f(w,d)</math> 
