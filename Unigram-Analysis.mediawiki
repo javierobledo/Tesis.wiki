@@ -43,10 +43,8 @@ If you order the terms in the vocabulary of a corpus by the frequency (usually t
 
 ==Algorithm==
 
-# Por cada década en el período comprendido desde el 1700 al 1800 (siglo XVIII):
-
-## Obtener la frecuencia relativa de cada término que compone el vocabulario de dicho período
-## Ordenar los términos del período de acuerdo a su frecuencia relativa
-## Obtener los top-k términos del período
-
-# Graficar la evolución de los k-terminos en cada período.
+# For each decade in the time period from 1700 to 1800 (XVIII century):
+## Obtain the relative term frequency of each term from the vocabulary of that decade
+## Obtain the decendent order of terms based on their frequency
+## Obtain the top-k terms of the decade
+# Graphic the evolution of top-k terms in each decade
