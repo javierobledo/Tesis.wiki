@@ -22,3 +22,5 @@ This kind of frequency, denoted by <math>df(w,D)</math>, represents the amount o
 <math>df(w,D) = |\{d\in D|w\in d\}|</math>
 
 Be <math>D_t</math> a corpus of documents which year of publication was <math>t</math>, then the document frequency for a time-slice between <math>t_i</math> and <math>t_f</math> is:
+
+<math>df(w,t_i,t_f,D)=\sum_{t_i\leq t<t_f}|\{d\in D_t|w\in d\}|</math>
