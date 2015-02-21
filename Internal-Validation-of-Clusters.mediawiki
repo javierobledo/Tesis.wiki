@@ -1,0 +1,6 @@
+==Internal Metrics==
+===Davies-Bouldin===
+===Dunn===
+===Silohuette===
+==Best value of k==
+==Algorithm==
