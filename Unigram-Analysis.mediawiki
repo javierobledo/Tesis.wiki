@@ -5,4 +5,4 @@ Be <math>w</math> a term and <math>D=\{d_1,d_2,...,d_n\}</math> a corpus of <mat
 
 <math>f(w,D)=\sum_{d\in D}f(w,d)</math>
 
-Where f(w,d) is the amount of time the term <math>w</math> is found in document <math>d</math>
+Where <math>f(w,d)</math> is the amount of time the term <math>w</math> is found in document <math>d</math>
