@@ -1,3 +1,4 @@
 ==Use Index==
-<math>useindex(w)=\sum_{i}fr(w,i)d(w,i)</math>
+<math>use(w)=\sum_{i}fr(w,i)d(w,i)</math>
 ==Adoption Index==
+<math>adoption(w)=\sum_{i>j}(fr(w,i)-fr(w,j))d(w,i)d(w,j)</math>
