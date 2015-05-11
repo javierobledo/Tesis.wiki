@@ -1,2 +1,3 @@
 ==Use Index==
+<math>use_index(w)=\sum_{t_i\leq t <t_f}fr(w,t_i,t_f,D)d(t_i,t_f)</math>
 ==Adoption Index==
